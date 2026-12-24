@@ -1,0 +1,14 @@
+# segredos: nunca subir
+chave.txt
+*.pem
+*.key
+.env
+.env.*
+secrets*
+segredo*
+data/
+server/
+public/
+node_modules/
+*.zip
+*.sql

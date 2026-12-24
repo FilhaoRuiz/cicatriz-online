@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-0Zhpc6BbyKZ7A0KVBAi34CTLFDrifQ77FyfeHt2AepI=' 'sha256-Fc7OSqj0YasgBVb7lOy6lSmcN7X5CC5YJvcuU8JSYi8='; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob: data:; connect-src 'self' blob: data: https://jjhyfkrfuaaomiidkkvo.supabase.co wss://jjhyfkrfuaaomiidkkvo.supabase.co wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884 https://0.peerjs.com wss://0.peerjs.com https://*.trycloudflare.com wss://*.trycloudflare.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Cicatriz Online</title>
+<meta name="claude:search" content="Cicatriz Online, jogo de RPG de ação em 3D no navegador, em português. O jogador escolhe uma vocação, entra em portais de dungeon por rank, caça monstros, completa tasks para liberar chefes e melhora o equipamento, sempre no mesmo mundo online com outros jogadores. Ilha aberta com oito regiões, portais surpresa, missões, pets e visual de anime.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@500;700&display=swap" media="print" id="fonte">
+<link rel="stylesheet" href="v1223213305/style.css">
+<link rel="preload" as="image" href="v1223213305/img/fundo.webp">
+<link rel="modulepreload" href="v1223213305/js/main.js">
+<link rel="modulepreload" href="v1223213305/js/p-QRIJA5SB.js">
+</head>
+<body>
+<div id="carga"><div class="arte"></div><div class="meio"><h1 class="lustre">CICATRIZ ONLINE</h1><p id="cst">Forjando o mundo…</p><div class="trilho"><i></i></div><b id="cpc" data-cru>0%</b><p id="cdica"></p></div></div>
+<script>
+{ const f = document.getElementById('fonte'), v = () => { f.media = 'all'; }; if (f) { f.sheet ? v() : f.addEventListener('load', v); } }
+{ // carregamento de verdade: cada arquivo que chega empurra a barra
+  const $ = s => document.querySelector(s), C = $('#carga'), en = (localStorage.cic_lang || (/^pt/i.test(navigator.language) ? 'pt' : 'en')) === 'en', calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const ST = en ? ['Forging the world…', 'Lighting the scar…', 'Waking the monsters…', 'Opening the gates…'] : ['Forjando o mundo…', 'Acendendo a cicatriz…', 'Acordando os monstros…', 'Abrindo os portões…'];
+  const DI = en ? ['Rarer monsters glow brighter, and so does what they drop.', 'Eating and drinking keeps your life coming back.', 'A white skull means that player attacked an innocent.', 'Roll at the last moment: a perfect dodge slows time.', 'Every weapon trains its own skill. The more you hit, the better you get.', 'The higher the mountain, the stronger what lives there.', 'Bosses learn who heals. Protect your healer.'] : ['Quanto mais raro o monstro, mais ele brilha. E o que ele solta também.', 'Comer e beber mantém sua vida voltando sozinha.', 'Caveira branca: aquele jogador atacou um inocente.', 'Role no último instante: a esquiva perfeita deixa o tempo lento.', 'Cada arma treina a própria habilidade. Quanto mais bate, melhor fica.', 'Quanto mais alto na montanha, mais forte é quem mora lá.', 'Os chefes aprendem quem está curando. Proteja o curandeiro.'];
+  const N = document.querySelectorAll('link[rel=modulepreload]').length + 3; let vistos = 0, alvo = 0.04, v = 0, piso = 0, fim = 0, ant = performance.now(), d = Math.floor(Math.random() * DI.length); const dica = () => { const p = $('#cdica'); if (!p) return; p.classList.remove('on'); setTimeout(() => { p.textContent = DI[d++ % DI.length]; p.classList.add('on'); }, 320); }; dica(); const td = setInterval(dica, 4200);
+  try { new PerformanceObserver(l => { vistos += l.getEntries().filter(e => /\.js/.test(e.name)).length; alvo = Math.max(alvo, Math.min(0.7, vistos / N * 0.7)); }).observe({ type: 'resource', buffered: true }); } catch { /* navegador antigo: a barra anda pelo tempo */ }
+  if (!calmo) for (let i = 0; i < 26; i++) { const b = document.createElement('i'); b.className = 'br'; b.style.cssText = `left:${(i * 37 + 9) % 100}%;--t:${5 + i % 5 * 1.4}s;--d:-${i * 0.7}s;--x:${(i % 7 - 3) * 14}px;--s:${2 + i % 4}px`; C.append(b); }
+  window.__carga = k => { alvo = Math.max(alvo, k); if (k >= 1) fim = 1; };
+  const passo = () => { if (!C.isConnected) return; const ag = performance.now(), n = Math.min(12, (ag - ant) / 33), teto = fim ? 1 : Math.min(0.97, alvo + 0.12); ant = ag; v += (alvo - v) * (1 - Math.pow(fim ? 0.68 : 0.93, n)) + (v < teto ? 0.0007 * n : 0); v = Math.min(v, teto); if (fim && v > 0.985) v = 1; $('.trilho i').style.transform = 'scaleX(' + v + ')'; $('#cpc').textContent = Math.floor(v * 100) + '%'; $('#cst').textContent = ST[Math.min(3, Math.floor(v * 4))]; if (v >= 1) { clearInterval(td); C.classList.add('vai'); setTimeout(() => C.remove(), calmo ? 10 : 750); return; } setTimeout(passo, 33); }; passo();
+}
+</script>
+<canvas id="gl"></canvas><canvas id="hud"></canvas><div id="vig"></div>
+<main id="title">
+  <h1>Cicatriz Online</h1>
+  <div id="lingua" data-cru><button type="button" data-l="pt" aria-label="Português">PT</button><button type="button" data-l="en" aria-label="English">EN</button></div>
+  <p id="load"></p>
+  <form id="start" hidden>
+    <label for="nome">Seu nome</label><input id="nome" maxlength="16" autocomplete="off" placeholder="Kael">
+    <div id="conta" hidden></div>
+    <div id="vocs" role="radiogroup" aria-label="Vocação"></div><p id="vdesc"></p><button type="button" id="blook">Mudar aparência</button>
+    <div id="rooms"></div>
+    <div class="go"><button type="button" id="host" hidden>Criar sala</button><button type="button" id="world" class="main" hidden>Entrar no mundo online</button><button type="button" id="server" class="main" hidden>Entrar no servidor</button></div>
+    <p id="roomtip" hidden>Para jogar em dupla, convide a pessoa por aqui: <claude-share></claude-share></p>
+  </form>
+</main>
+<section id="game" hidden>
+  <div id="stat"><b id="top"><i id="rank">E</i><span id="who"></span></b><div class="bar xp"><i></i><span></span></div><div id="need"><span>Fome</span><div class="bar fo"><i></i></div><span>Sede</span><div class="bar se"><i></i></div></div><p id="gold"></p></div>
+  <div id="map"><canvas width="120" height="120"></canvas><p id="zone"></p></div>
+  <div id="task"><b></b><span></span><div class="bar"><i></i></div></div>
+  <div id="party"></div>
+  <div id="bossbar" hidden><b></b><div class="bar hp"><i></i></div><div class="bar brk"><i></i></div><small></small></div>
+  <div id="sys" aria-live="polite"></div><div id="news" aria-live="polite"></div><div id="save" role="alert" hidden></div>
+  <div id="treino" hidden></div>
+  <div id="prova" role="dialog" aria-label="É você mesmo?" hidden></div>
+  <div id="ban" aria-live="polite" hidden><b></b><span></span></div>
+  <div id="cut" hidden><i></i><div><b></b><span></span></div></div>
+  <div id="talk" hidden role="dialog" aria-label="História"><canvas width="150" height="150"></canvas><div><b></b><p></p><nav><button type="button" class="sk">Pular</button><button type="button" class="nx main">Continuar</button></nav></div></div>
+  <div id="log" aria-live="polite"></div>
+  <div id="chat" hidden><nav></nav><div class="ls" aria-live="polite"></div><form><input id="msg" maxlength="120" autocomplete="off" aria-label="Mensagem"><button>Enviar</button></form></div>
+  <div id="stick"><i></i></div>
+  <canvas id="cvida" class="cris" width="240" height="240" aria-label="Vida"></canvas><canvas id="cmana" class="cris" width="240" height="240" aria-label="Mana"></canvas>
+  <div id="bar"></div><div id="broll"></div>
+  <button type="button" id="bmic" data-m="0" hidden><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><rect x="17" y="5" width="14" height="24" rx="7" fill="currentColor"/><path d="M10 22c0 18 28 18 28 0M24 36v7M16 43h16"/><path class="x" d="M7 7l34 34"/></svg></button>
+  <button type="button" id="bpk" hidden><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C12 4 5 12 5 22c0 7 4 10 8 12v8h22v-8c4-2 8-5 8-12C43 12 36 4 24 4z"/><circle cx="16" cy="23" r="5"/><circle cx="32" cy="23" r="5"/><path d="M24 27l-3 6h6zM19 37v5M24 37v5M29 37v5"/></svg></button>
+  <nav id="menu"><button id="bexit" hidden>Sair</button><button id="bopt">Menu</button><button id="bshop" hidden>Loja</button><button id="bbag" hidden>Mochila</button><button id="bchat" hidden>Falar</button><div id="atalhos"></div></nav>
+</section>
+<div id="intro" hidden><div class="fx"></div><div class="card"><p class="tit"></p><h2></h2><p class="fala"></p><div class="ficha"></div></div><small>Toque para pular</small></div>
+<canvas id="link" hidden></canvas><p id="linkt" hidden>Conexão iniciada</p>
+<div id="panel" hidden></div><div id="tip" hidden></div><div id="look" role="status" hidden></div>
+<script>
+{ // avisa na tela se o jogo não conseguir abrir
+  const falha = t => { if (window.__falhou) return; window.__falhou = 1; const cg = document.getElementById('carga'); if (cg) cg.remove(); document.getElementById('title').hidden = false; const p = document.getElementById('load'); p.textContent = t; const b = document.createElement('button'); b.textContent = 'Tentar de novo'; b.className = 'main'; b.style.cssText = 'display:block;margin-top:12px'; b.onclick = () => location.reload(); p.append(b); };
+  window.__falha = falha;
+  const erro = m => { if (window.__pronto) return; falha(/webgl/i.test(m) ? 'Este navegador não liberou o 3D. Abra o link pelo Chrome atualizado.' : 'O jogo não abriu. Motivo: ' + String(m).slice(0, 160)); };
+  addEventListener('error', e => (e.target && e.target.rel === 'stylesheet' && /^https/.test(e.target.href)) || erro(e.message || 'um arquivo não carregou'), true); addEventListener('unhandledrejection', e => erro(e.reason && e.reason.message || e.reason));
+}
+</script>
+<script type="module" src="v1223213305/js/main.js"></script>
+</body>
+</html>
