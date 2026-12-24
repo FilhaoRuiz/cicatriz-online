@@ -142,3 +142,6 @@ Human, de Vladimir Mandic, com BlazeFace, FaceMesh e recorte de selfie do Google
 CRIATURAS NOVAS (24/12)
 - Dragão da Cinza (green-dragon), Dragão da Tempestade (blue-ice-dragon), Ent, Ent da Cerejeira e Raiz-Mãe (treant-tree-creature), caveira dos esqueletos (anatomical-human-skull), peixes, bigorna e forja: mint.gg, CC0 (uso comercial livre). Ossos, movimentos e cores feitos no projeto (tools/bichos/artista.py).
 - Caranguejo: corpo da aranha do Quaternius (CC0) com carapaça e pinças feitas no projeto.
+
+ÍCONES DO MENU (24/12)
+- img/menu.webp: Fluent Emoji 3D, da Microsoft (licença MIT, uso comercial livre). O símbolo do Discord vem do pacote simple-icons (CC0) e é marca do Discord, usado só para levar à nossa comunidade.
