@@ -2,15 +2,13 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-0Zhpc6BbyKZ7A0KVBAi34CTLFDrifQ77FyfeHt2AepI=' 'sha256-Fc7OSqj0YasgBVb7lOy6lSmcN7X5CC5YJvcuU8JSYi8='; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob: data:; connect-src 'self' blob: data: https://jjhyfkrfuaaomiidkkvo.supabase.co wss://jjhyfkrfuaaomiidkkvo.supabase.co wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884 https://0.peerjs.com wss://0.peerjs.com https://*.trycloudflare.com wss://*.trycloudflare.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-D0YFrW7qBs6JQ1njrTJVCkkGjlWhVSfv7uGrbtI3xyQ=' 'sha256-Fc7OSqj0YasgBVb7lOy6lSmcN7X5CC5YJvcuU8JSYi8=' 'sha256-4CspQnazEJT+XcNKtuH1lmjMl/GPU52MbnKEg3cFP2s='; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob: data:; connect-src 'self' blob: data: https://jjhyfkrfuaaomiidkkvo.supabase.co wss://jjhyfkrfuaaomiidkkvo.supabase.co wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884 https://0.peerjs.com wss://0.peerjs.com https://*.trycloudflare.com wss://*.trycloudflare.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Cicatriz Online</title>
 <meta name="claude:search" content="Cicatriz Online, jogo de RPG de ação em 3D no navegador, em português. O jogador escolhe uma vocação, entra em portais de dungeon por rank, caça monstros, completa tasks para liberar chefes e melhora o equipamento, sempre no mesmo mundo online com outros jogadores. Ilha aberta com oito regiões, portais surpresa, missões, pets e visual de anime.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@500;700&display=swap" media="print" id="fonte">
-<link rel="stylesheet" href="v1223215806/style.css">
-<link rel="preload" as="image" href="v1223215806/img/fundo.webp">
-<link rel="modulepreload" href="v1223215806/js/main.js">
-<link rel="modulepreload" href="v1223215806/js/p-QRIJA5SB.js">
+<link rel="stylesheet" href="v1223220633/style.css">
+<link rel="preload" as="image" href="v1223220633/img/fundo.webp">
 </head>
 <body>
 <div id="carga"><div class="arte"></div><div class="meio"><h1 class="lustre">CICATRIZ ONLINE</h1><p id="cst">Forjando o mundo…</p><div class="trilho"><i></i></div><b id="cpc" data-cru>0%</b><p id="cdica"></p></div></div>
@@ -20,7 +18,7 @@
   const $ = s => document.querySelector(s), C = $('#carga'), en = (localStorage.cic_lang || (/^pt/i.test(navigator.language) ? 'pt' : 'en')) === 'en', calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const ST = en ? ['Forging the world…', 'Lighting the scar…', 'Waking the monsters…', 'Opening the gates…'] : ['Forjando o mundo…', 'Acendendo a cicatriz…', 'Acordando os monstros…', 'Abrindo os portões…'];
   const DI = en ? ['Rarer monsters glow brighter, and so does what they drop.', 'Eating and drinking keeps your life coming back.', 'A white skull means that player attacked an innocent.', 'Roll at the last moment: a perfect dodge slows time.', 'Every weapon trains its own skill. The more you hit, the better you get.', 'The higher the mountain, the stronger what lives there.', 'Bosses learn who heals. Protect your healer.'] : ['Quanto mais raro o monstro, mais ele brilha. E o que ele solta também.', 'Comer e beber mantém sua vida voltando sozinha.', 'Caveira branca: aquele jogador atacou um inocente.', 'Role no último instante: a esquiva perfeita deixa o tempo lento.', 'Cada arma treina a própria habilidade. Quanto mais bate, melhor fica.', 'Quanto mais alto na montanha, mais forte é quem mora lá.', 'Os chefes aprendem quem está curando. Proteja o curandeiro.'];
-  const N = document.querySelectorAll('link[rel=modulepreload]').length + 3; let vistos = 0, alvo = 0.04, v = 0, piso = 0, fim = 0, ant = performance.now(), d = Math.floor(Math.random() * DI.length); const dica = () => { const p = $('#cdica'); if (!p) return; p.classList.remove('on'); setTimeout(() => { p.textContent = DI[d++ % DI.length]; p.classList.add('on'); }, 320); }; dica(); const td = setInterval(dica, 4200);
+  const N = 1e9; let vistos = 0, alvo = 0.04, v = 0, piso = 0, fim = 0, ant = performance.now(), d = Math.floor(Math.random() * DI.length); const dica = () => { const p = $('#cdica'); if (!p) return; p.classList.remove('on'); setTimeout(() => { p.textContent = DI[d++ % DI.length]; p.classList.add('on'); }, 320); }; dica(); const td = setInterval(dica, 4200);
   try { new PerformanceObserver(l => { vistos += l.getEntries().filter(e => /\.js/.test(e.name)).length; alvo = Math.max(alvo, Math.min(0.7, vistos / N * 0.7)); }).observe({ type: 'resource', buffered: true }); } catch { /* navegador antigo: a barra anda pelo tempo */ }
   if (!calmo) for (let i = 0; i < 26; i++) { const b = document.createElement('i'); b.className = 'br'; b.style.cssText = `left:${(i * 37 + 9) % 100}%;--t:${5 + i % 5 * 1.4}s;--d:-${i * 0.7}s;--x:${(i % 7 - 3) * 14}px;--s:${2 + i % 4}px`; C.append(b); }
   window.__carga = k => { alvo = Math.max(alvo, k); if (k >= 1) fim = 1; };
@@ -73,6 +71,6 @@
   addEventListener('error', e => (e.target && e.target.rel === 'stylesheet' && /^https/.test(e.target.href)) || erro(e.message || 'um arquivo não carregou'), true); addEventListener('unhandledrejection', e => erro(e.reason && e.reason.message || e.reason));
 }
 </script>
-<script type="module" src="v1223215806/js/main.js"></script>
+<script>{ const L = [["v1223220633/js/main.js",1627521],["v1223220633/js/p-D4N26VWN.js",893],["v1223220633/js/p-QRIJA5SB.js",235],["v1223220633/m/base.bin",1048274]], T = L.reduce((a, q) => a + q[1], 0); let g = 0; Promise.all(L.map(async ([u]) => { const r = await fetch(u), R = r.body.getReader(); for (;;) { const { done, value } = await R.read(); if (done) break; g += value.length; __carga(Math.min(1, g / T) * 0.7); } })).catch(() => { }).finally(() => import('./v1223220633/js/main.js').catch(e => window.__falha && window.__falha('Não consegui baixar o jogo. Confira a internet e toque em Tentar de novo.'))); }</script>
 </body>
 </html>
