@@ -106,3 +106,7 @@ THE SOFTWARE.
 FreePD, domínio público (CC0).
 ===== Movimentos =====
 The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
+===== Criaturas 3D =====
+Modelos base em domínio público (CC0 1.0): Quaternius (quaternius.com), KayKit por Kay Lousberg (kaylousberg.com) e Grab3D (grab3d.com). Modificados para o Cicatriz Online.
+Os modelos do Grab3D foram feitos com ajuda de inteligência artificial, segundo o próprio autor.
