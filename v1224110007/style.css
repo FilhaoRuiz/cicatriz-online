@@ -324,3 +324,5 @@ body.fp.mira{cursor:auto}body.pescando #miraF{display:none}
 #start.criando #conta{display:none}
 #vocs .classe[aria-checked=true]{background-position:50% 27%}#vocs .classe.mais{background-image:none}
 @media (min-width:600px) and (max-width:1100px){#bossbar{left:47%;width:min(230px,27vw)}}
+
+#batismo label{display:block;margin-bottom:3px}#batismo input{width:100%}#vacoes{display:flex;gap:6px}#vacoes[hidden],#batismo[hidden]{display:none}#vacoes button{flex:1;min-height:40px;font-size:14px}button.apaga{background:linear-gradient(#7a2430,#4a121c)!important;border-color:#d8606c!important;color:#fff!important}button.apaga:disabled{opacity:.45}
