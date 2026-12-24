@@ -288,3 +288,8 @@ button.main{position:relative;overflow:hidden;animation:pulsa 2.6s infinite}butt
 #intro .hist{color:#ffd98a;margin:2px 0 0}#intro .hist.bravo{color:#ff8a78;font-weight:800}
 
 .bar.eq{position:relative;height:8px;background:#0a1430;border-radius:4px;overflow:hidden;margin-top:6px}.bar.eq i{position:absolute;top:0;bottom:0;width:0}.bar.eq::after{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:#fff8}
+.mbairro{width:100%;max-width:640px;display:block;margin:8px auto;border-radius:10px;border:2px solid #c89b4e;cursor:pointer}
+
+#bmic.ptt{border-style:dashed;touch-action:none;user-select:none;-webkit-user-select:none}#bmic.ptt[data-m='1']{border-style:solid;transform:scale(1.15)}
+
+@media (max-width:520px){#panel .row{flex-wrap:wrap;justify-content:flex-start}#panel .row span{flex:1 1 55%;min-width:55%}#panel .row:has(>button~button) span{flex-basis:100%}#panel .row>button{flex:0 1 auto}}
