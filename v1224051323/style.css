@@ -311,3 +311,7 @@ button.main{position:relative;overflow:hidden;animation:pulsa 2.6s infinite}butt
 body.pescando #bar,body.pescando #stick,body.pescando #broll,body.pescando #bmic,body.pescando #dica,body.pescando #cvida,body.pescando #cmana,body.pescando #bpk,body.pescando #menu,body.pescando #task,body.pescando #map,body.pescando #fome,body.pescando #treino{visibility:hidden}
 @media (max-width:520px){#pesca .lado{bottom:auto;top:108px;width:96px}body.pescando #stat{visibility:hidden}}
 #panel .abas{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}#panel .abas button{min-height:36px;padding:4px 12px;font-size:14px}
+
+/* primeira pessoa */
+#miraF{position:fixed;left:50%;top:50%;z-index:2;pointer-events:none;transform:translate(-50%,-50%)}#miraF[hidden]{display:none}#miraF i{display:block;width:7px;height:7px;margin:auto;border-radius:50%;background:#fff;box-shadow:0 0 0 1.5px #0a1428aa;transition:all .12s}#miraF b{position:absolute;left:50%;top:22px;transform:translateX(-50%);white-space:nowrap;font-size:14px;color:#ffe9c0;text-shadow:0 1px 3px #000,0 0 6px #000}#miraF.ini i{width:22px;height:22px;background:none;border:2.5px solid #ff4a3a;box-shadow:0 0 8px #ff3020aa}#miraF.ini b{color:#ff9a8a}#miraF.usa i{width:15px;height:15px;background:none;border:2.5px solid #ffd060}
+body.fp.mira{cursor:auto}body.pescando #miraF{display:none}
