@@ -74,7 +74,7 @@ if (process.argv[2] === 'jogo') {
   if (!chave) { diz('Falta a chave do servidor.'); process.exit(1); }
   if (RES) {
     // porta pública: qualquer visita acorda a reserva; o jogo passa direto para o servidor de dentro
-    const s = http.createServer((q, r) => { if (!tentando && !saindo) principal(); r.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }); r.end(filho ? '{"reserva":"no ar"}' : '{"reserva":"de prontidao"}'); });
+    const s = http.createServer((q, r) => { if (!tentando && !saindo) principal(); r.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }); r.end(JSON.stringify({ reserva: filho ? 'no ar' : 'de prontidao', aparelho: q.headers['cf-connecting-ip'] ? 'cf' : q.headers['true-client-ip'] ? 'tc' : 'nao' })); });
     s.on('upgrade', (q, a, h) => { if (!filho) return a.destroy(); const b = net.connect(JOGO, '127.0.0.1', () => { const ip = String(q.headers['cf-connecting-ip'] || q.headers['true-client-ip'] || a.remoteAddress || '?').slice(0, 45); let t = `GET ${q.url} HTTP/1.1\r\n`; for (let i = 0; i < q.rawHeaders.length; i += 2) if (!/^(cf-connecting-ip)$/i.test(q.rawHeaders[i])) t += `${q.rawHeaders[i]}: ${q.rawHeaders[i + 1]}\r\n`; b.write(t + `cf-connecting-ip: ${ip}\r\n\r\n`); if (h.length) b.write(h); a.pipe(b); b.pipe(a); }); const f = () => { a.destroy(); b.destroy(); }; a.on('error', f); b.on('error', f); a.on('close', f); b.on('close', f); });
     s.listen(PORTA, () => { diz('Reserva de prontidão.'); principal(); });
     setInterval(() => { if (!filho && !tentando && !saindo) principal(); }, 20000);
