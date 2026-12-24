@@ -110,3 +110,24 @@ The data used in this project was obtained from mocap.cs.cmu.edu. The database w
 ===== Criaturas 3D =====
 Modelos base em domínio público (CC0 1.0): Quaternius (quaternius.com), KayKit por Kay Lousberg (kaylousberg.com) e Grab3D (grab3d.com). Modificados para o Cicatriz Online.
 Os modelos do Grab3D foram feitos com ajuda de inteligência artificial, segundo o próprio autor.
+
+===== Personagens e moradores (CC0 1.0, domínio público: pode usar e vender, sem pagar e sem crédito obrigatório) =====
+Rosto, olhos, sobrancelhas, mãos e braços ... Universal Base Characters [Standard], de Quaternius. quaternius.com
+Roupa de vila, roupa de caçador, botas, luvas, ombreira e capuz ... Modular Character Outfits - Fantasy [Standard], de Quaternius
+Avental do ferreiro ... feito para o jogo, por cima da roupa do Quaternius
+Armadura de cavaleiro (corpo, braços, pernas e botas) ... Medieval Knight Armor, mint.gg
+Elmos ... Medieval Knight Helmet, Great Helm, Viking Horned Helmet, mint.gg
+Manto do mago e do curandeiro, saia dos vestidos ... Hooded Wizard Robe, mint.gg
+Capas, xale ... Hooded Cloak, mint.gg
+39 cabelos e 6 barbas ... coleção de cabelos, mint.gg (buzz-cut, side-part, caesar, quiff, messy, mohawk, curly, afro, shoulder-length, man-bun, cornrows, dreadlocks, bob, long-straight, long-wavy, long-curly, pixie, ponytail, top-bun, pigtails, twin-tails, afro-puffs, viking-mohawk, curtain, slicked-back, box-braids, side-braid, wolf-cut, pompadour, chignon, top-knot; full, goatee, handlebar, viking, mutton-chops, short-boxed)
+Espadas ... Medieval Longsword, Fantasy Broadsword, Glowing Magic Sword, mint.gg
+Machados e maças ... Viking Battle Axe, Double Bladed War Axe, Medieval Flanged Mace, Ornate Medieval War Hammer, mint.gg
+Arcos ... Recurve Bow, Fantasy Elven Bow, mint.gg
+Cajados e varinha ... Magic Crystal Staff, Wizard Staff, Magic Wand, mint.gg
+Adagas ... Medieval Dagger, Pirate Dagger, Elven Dagger, mint.gg
+Escudos ... Round Wooden Viking Shield, Norman Kite Shield, Knight Heater Shield, mint.gg
+Óculos e brinco ... Black Frame Eyeglasses, Round Tortoiseshell Eyeglasses, Aviator Sunglasses, Black Square Sunglasses, Gold Hoop Earring, mint.gg
+Movimentos do corpo ... os mesmos de antes, já listados
+
+===== Leitura do rosto na foto (MIT) =====
+Human, de Vladimir Mandic, com BlazeFace, FaceMesh e recorte de selfie do Google MediaPipe (Apache 2.0). Roda dentro do aparelho.
