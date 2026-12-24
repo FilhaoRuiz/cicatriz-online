@@ -138,3 +138,7 @@ Movimentos do corpo ... os mesmos de antes, já listados
 
 ===== Leitura do rosto na foto (MIT) =====
 Human, de Vladimir Mandic, com BlazeFace, FaceMesh e recorte de selfie do Google MediaPipe (Apache 2.0). Roda dentro do aparelho.
+
+CRIATURAS NOVAS (24/12)
+- Dragão da Cinza (green-dragon), Dragão da Tempestade (blue-ice-dragon), Ent, Ent da Cerejeira e Raiz-Mãe (treant-tree-creature), caveira dos esqueletos (anatomical-human-skull), peixes, bigorna e forja: mint.gg, CC0 (uso comercial livre). Ossos, movimentos e cores feitos no projeto (tools/bichos/artista.py).
+- Caranguejo: corpo da aranha do Quaternius (CC0) com carapaça e pinças feitas no projeto.
