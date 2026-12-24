@@ -127,6 +127,13 @@ Cajados e varinha ... Magic Crystal Staff, Wizard Staff, Magic Wand, mint.gg
 Adagas ... Medieval Dagger, Pirate Dagger, Elven Dagger, mint.gg
 Escudos ... Round Wooden Viking Shield, Norman Kite Shield, Knight Heater Shield, mint.gg
 Óculos e brinco ... Black Frame Eyeglasses, Round Tortoiseshell Eyeglasses, Aviator Sunglasses, Black Square Sunglasses, Gold Hoop Earring, mint.gg
+Baús e baú enganador ... Open Gold Treasure Chest, Fantasy Mimic Chest, mint.gg
+Cabeças de duende, orc e draconato, elmo grego ... Goblin, Orc Warrior, Lizardfolk Warrior, Greek Helmet, mint.gg
+Objetos do mundo ... Anatomical Human Skull, Blacksmith Iron Anvil, Medieval Stone Well, Medieval Blacksmith Forge, Medieval Wooden Cart, Medieval Wooden Barrel, Wooden Crate, Wooden Bench, Wooden Fence, Burning Campfire, Low Poly Red Mushroom, Round Green Bush, mint.gg
+Casas ... Medieval House, Low Poly Medieval House, Cottage House, English Stone Cottage, Low Poly Cottage, Medieval Fantasy Inn, Medieval Blacksmith Shop, mint.gg
+Árvores ... Cherry Blossom Tree, Oak Tree, Japanese Maple Tree, Pine Tree, Palm Tree, Autumn Maple Tree, mint.gg
+Bichos ... Farm Boar, Dire Wolf, mint.gg
+Peixes ... Goldfish, Common Carp, Koi Fish, Rainbow Trout, Atlantic Salmon, Channel Catfish, Electric Eel, Piranha Fish, Bluefin Tuna, Pufferfish, Swordfish, Clownfish, Betta Fish, Armored Catfish, Northern Pike, Dunkleosteus, mint.gg
 Movimentos do corpo ... os mesmos de antes, já listados
 
 ===== Leitura do rosto na foto (MIT) =====
