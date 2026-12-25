@@ -367,3 +367,4 @@ body.mira,body.mira *{cursor:none!important}
 @media(max-height:460px){.pgt .cx{padding:12px}.pgt h2{font-size:22px}.ops .op{min-height:120px;padding:6px}.ops .fig{width:46px;height:46px}.robo h2{font-size:24px}.robo p{font-size:14px;margin-top:2px}.robo .tempo{font-size:26px}}
 @media(max-width:520px){.ops,.dois{grid-template-columns:1fr}.ops .op{min-height:0;flex-direction:row;flex-wrap:wrap;text-align:left}}
 @media(max-height:460px){.robo{left:8px;top:8px;transform:none;width:44vw;padding:8px 12px}.robo~#prova,body:has(.robo) #prova{left:auto;right:8px;transform:translateY(-50%);width:50vw}}
+.side2 .lug{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;border-left:4px solid var(--c)!important;height:auto;min-height:44px;white-space:normal}.side2 .lug small{white-space:nowrap}
