@@ -380,3 +380,4 @@ body.parado::after{content:'';position:fixed;inset:0;pointer-events:none;z-index
 
 #panel .row:has(>button:nth-of-type(6))>button{flex:1 1 22%}
 @media (max-height:520px){body:has(#panel:not([hidden])) #licao{visibility:hidden}}
+@media (pointer:fine) and (min-width:620px){#bar{width:max-content}#bar button{width:clamp(30px,calc((100vw - 250px)/12 - 5px),58px);height:clamp(40px,calc((100vw - 250px)/12 - 5px),58px)}}@media (pointer:fine) and (min-width:620px) and (max-width:980px){#bar{gap:4px}#bar .px{width:36px!important;height:36px!important}#bar svg{width:26px;height:26px}#bar .rec{display:none}}
