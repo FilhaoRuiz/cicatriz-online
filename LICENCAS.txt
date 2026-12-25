@@ -145,3 +145,12 @@ CRIATURAS NOVAS (24/12)
 
 ÍCONES DO MENU (24/12)
 - img/menu.webp: Fluent Emoji 3D, da Microsoft (licença MIT, uso comercial livre). O símbolo do Discord vem do pacote simple-icons (CC0) e é marca do Discord, usado só para levar à nossa comunidade.
+
+MONSTROS DO CASTELO (andares 1 a 5)
+- Mint (CC0): slime verde, goblin saqueador, goblin arqueiro, xama orc, orc guerreiro, Throk, Karg, esqueleto guerreiro, mago sombrio, cavaleiro caido, Valdrac, Vex, dragao azul, golem de cristal (so o esqueleto; corpo feito no jogo), anao sombrio (corpo, elmo, barba e machado), minotauro, cogumelo, lagarto, lobisomem, cranio da centopeia, arco.
+- Grab3D (CC0): tigre listrado, urso pardo, dragao vermelho, serpe, grifo, harpia.
+- OpenGameArt, colecao CC0: urso polar, tigre branco, hiena, cachorrinho, cabra, salamandra, morcego, aguia.
+- Quaternius (CC0): base do javali Corg e das aranhas.
+- Feitos para este jogo: centopeia de cristal, verme de pedra, slimes azul e roxo, portao do castelo, ilhas dos andares.
+- Movimentos dos humanoides: KayKit (CC0).
+- Vozes: Kokoro (Apache 2.0).
