@@ -1,0 +1,13 @@
+{
+  "id": "../", "start_url": "../", "scope": "../",
+  "name": "Cicatriz Online", "short_name": "Cicatriz",
+  "description": "RPG de ação online em 3D: cace monstros, vença chefes e suba o castelo de cem andares com os amigos.",
+  "lang": "pt-BR", "dir": "ltr", "categories": ["games"],
+  "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "orientation": "any",
+  "background_color": "#0a1226", "theme_color": "#0a1226",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone-redondo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
