@@ -51,7 +51,7 @@ if (process.argv[2] === 'jogo') {
   const roda = () => new Promise(fim => {
     fimTeste();
     visto = Date.now(); saude = {}; online = 0;
-    const f = filho = fork(EU, ['jogo'], { cwd: AQUI, stdio: ['ignore', 'pipe', 'pipe', 'ipc'], execArgv: RES ? ['--max-old-space-size=300'] : [], env: { ...process.env, PORT: String(JOGO), NUVEM: `http://127.0.0.1:${PONTE}/`, ...(RES ? { CHAVE: chave, URL_PUBLICA: MINHA, VAGAS: process.env.VAGAS || '12', MUNDOS: '1' } : {}) } });
+    const f = filho = fork(EU, ['jogo'], { cwd: AQUI, stdio: ['ignore', 'pipe', 'pipe', 'ipc'], execArgv: RES ? ['--max-old-space-size=300'] : [], env: { ...process.env, PORT: String(JOGO), NUVEM: `http://127.0.0.1:${PONTE}/`, ...(RES ? { CHAVE: chave, URL_PUBLICA: MINHA, VAGAS: process.env.VAGAS || '5', MUNDOS: '1', POUPA: '1' } : {}) } });
     const ve = d => { for (const l of String(d).split('\n')) if (l.trim()) { console.log(l); if (/erro|não guardei|não remontei|exception/i.test(l)) erro(l); } }; f.stdout.on('data', ve); f.stderr.on('data', ve);
     f.on('message', m => { visto = Date.now(); saude = m; });
     const cao = setInterval(() => { if (Date.now() - visto > 90000) { erro('Servidor travado por 90 s: religando'); mata(f); } }, 5000);
