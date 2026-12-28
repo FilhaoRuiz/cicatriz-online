@@ -12,7 +12,7 @@ if (process.argv[2] === 'jogo') {
     if (!/^v\d+$/.test(v.dir)) throw new Error('lista estranha'); if (!v.pacote) throw new Error('o site ainda não tem pacote novo');
     const b = Buffer.from(await (await get(`${v.dir}/servidor.bin`)).arrayBuffer()), K = Buffer.from(crypto.hkdfSync('sha256', chave, 'cicatriz', 'pacote do servidor', 32)), d = crypto.createDecipheriv('aes-256-gcm', K, b.subarray(0, 12)); d.setAAD(Buffer.from(v.dir)); d.setAuthTag(b.subarray(12, 28));
     let P; try { P = JSON.parse(zlib.gunzipSync(Buffer.concat([d.update(b.subarray(28)), d.final()]))); } catch { throw new Error('o pacote do site não foi feito pelo dono do jogo'); }
-    const L = Object.entries(P.files); if (P.dir !== v.dir || !L.every(([f]) => /^(server\/server|public\/shared\/[a-z0-9_]+)\.js$/i.test(f))) throw new Error('pacote estranho');
+    const L = Object.entries(P.files); if (P.dir !== v.dir || !L.every(([f]) => /^(server\/server|public\/shared\/[a-z0-9_-]+)\.js$/i.test(f))) throw new Error('pacote estranho');
     await mkdir(path.join(AQUI, 'public', 'shared'), { recursive: true }); await mkdir(path.join(AQUI, 'server'), { recursive: true }); for (const [f, t] of L) await writeFile(path.join(AQUI, f), t); process.env.ATUALIZA = v.dir; console.log('Jogo atualizado: ' + v.dir);
   } catch (e) { console.log('Não atualizei agora (' + e.message + '). Usando a versão que já está aqui.'); }
   let u = process.cpuUsage(), t = Date.now(); const bate = () => { const c = process.cpuUsage(u), a = Date.now(); if (process.connected) process.send({ mb: Math.round(process.memoryUsage().rss / 1048576), cpu: Math.round((c.user + c.system) / 10 / Math.max(1, a - t)), v: process.env.ATUALIZA || '' }); u = process.cpuUsage(); t = a; }; setInterval(bate, 5000);
