@@ -663,3 +663,5 @@ body:not(.cel) #missoes{top:calc(176px*var(--hud,1))!important}
 @media(max-width:560px){#panel.jornada .abas{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;mask-image:linear-gradient(90deg,#000 88%,transparent)}#panel.jornada .abas button{flex:0 0 auto;min-height:40px}#panel.jornada .abas>span{align-self:center;flex:0 0 auto}}
 #panel header>button{flex:none}#panel header>h2{min-width:0;overflow-wrap:anywhere}
 .jornada .dia{margin:12px 0 4px;color:#ffd76a;font-weight:800;font-size:14px}.jornada .momento{margin:4px 0;padding:8px 11px;border-left:4px solid #6a8ac8;border-radius:0 9px 9px 0;background:#14244880}.jornada .m_andar{border-color:#ffcf50}.jornada .m_chefe{border-color:#ff6a5a}.jornada .m_item{border-color:#ff9a3a}.jornada .m_titulo{border-color:#c88aff}.jornada .m_pet,.jornada .m_monta{border-color:#5dffa0}
+
+#bpk.ladrao{border-color:#ff9a3c!important;background:#3a1c06f0!important}#bpk.ladrao svg{opacity:1;fill:#ff9a3c}
