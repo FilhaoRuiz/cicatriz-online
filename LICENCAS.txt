@@ -156,3 +156,4 @@ MONSTROS DO CASTELO (andares 1 a 5)
 - Feitos para este jogo: centopeia de cristal, verme de pedra, slimes azul e roxo, portao do castelo, ilhas dos andares.
 - Movimentos dos humanoides: KayKit (CC0).
 - Vozes: Kokoro (Apache 2.0).
+- Símbolo do Instagram (public/js/comunidade.js): pacote simple-icons (CC0). É marca da Meta, usado só para levar ao perfil do jogo.
