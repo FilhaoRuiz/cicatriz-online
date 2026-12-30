@@ -165,3 +165,9 @@ VT323, de Peter Hull (SIL Open Font License 1.1, uso comercial livre): letra do 
 
 ===== Visual em pixel art (29/12/2026) =====
 Feito para este jogo (public/js/pix.js): câmera de cima, ponto quadrado, paleta, contorno, luz da noite, chão, madeira, pedra, moldura e relógio. Nenhum sprite, cenário ou personagem de outro jogo foi usado. Bonecos e bichos são os mesmos do jogo, com as licenças já listadas acima, redesenhados em pixel na hora.
+
+Montarias (29/12/2026): as 15 usam os bichos que o jogo ja tinha (mesmas licencas acima); sela, redea, estribo, armadura, crina e chifre do unicornio, estabulo e desenhos da loja feitos no proprio jogo.
+Som de chuva, trovao, rio, vento e fogo (29/12/2026): montados por codigo no proprio jogo (public/js/clima-som.js). Nenhum arquivo de som foi baixado.
+
+
+Ícones dos materiais e drops (public/img/materiais.webp): 48 desenhados para este jogo em tools/arte-mat/desenha.py; pérola e chave vêm da folha de itens do próprio jogo.
