@@ -171,3 +171,7 @@ Som de chuva, trovao, rio, vento e fogo (29/12/2026): montados por codigo no pro
 
 
 Ícones dos materiais e drops (public/img/materiais.webp): 48 desenhados para este jogo em tools/arte-mat/desenha.py; pérola e chave vêm da folha de itens do próprio jogo.
+
+Mini mapa (30/12): todos os desenhos em pixel feitos por nós em public/js/minimapa.js.
+Portais de pedra dos bairros, cidade e masmorras (30/12): modelo e efeito feitos por nós em public/js/portico.js.
+Casa de guilda, Bairro do Lago e guardião do baú: peças já listadas neste arquivo e geometria nossa.
