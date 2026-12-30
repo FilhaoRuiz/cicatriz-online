@@ -2,55 +2,82 @@
 <html lang="pt-BR" style="background:#191411">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-5Ptqp5q+cmlNO2SPoetEAM6NLHlbf0KCjWj1CwYXQs0=' 'sha256-rnyiaWRTAfLCtSIZaCJFAAJRAMeqh3Fz23Ct9YtCy8E=' 'sha256-a7d/LLZ7CfsLSiP2FIVNTeh8RSJkAqurobtc/vOSRKc=' 'sha256-Qd3O2JgqQJzzXSdjytY+36vFdR2YBcqJS3Y59cUvz24='; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob: data:; connect-src 'self' blob: data: https://jjhyfkrfuaaomiidkkvo.supabase.co wss://jjhyfkrfuaaomiidkkvo.supabase.co wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884 https://0.peerjs.com wss://0.peerjs.com https://*.trycloudflare.com wss://*.trycloudflare.com https://*.onrender.com wss://*.onrender.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-5Ptqp5q+cmlNO2SPoetEAM6NLHlbf0KCjWj1CwYXQs0=' 'sha256-LpkL/IGLBPY6COCqtHYY572pCk0tlhM78J70VHA5Wmw=' 'sha256-oTLdS1zZ6+fGy18jUHorWbLLRgxxqp255UAPEauHtjw=' 'sha256-iGTPwHAnwfX71gANTkUGwF3mpyJikKlY5iMragmeJ/Y='; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob: data:; connect-src 'self' blob: data: https://jjhyfkrfuaaomiidkkvo.supabase.co wss://jjhyfkrfuaaomiidkkvo.supabase.co wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884 https://0.peerjs.com wss://0.peerjs.com https://*.trycloudflare.com wss://*.trycloudflare.com https://*.onrender.com wss://*.onrender.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Cicatriz Online</title>
 <meta name="claude:search" content="Cicatriz Online, jogo de RPG de ação em 3D no navegador, em português. O jogador escolhe uma classe, entra em portais de masmorra por rank, caça monstros, completa tasks para liberar chefes e melhora o equipamento, sempre no mesmo mundo online com outros jogadores. Ilha aberta com oito regiões, portais surpresa, missões, pets e visual de anime.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="theme-color" content="#191411">
+<meta name="theme-color" content="#120c38">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Cicatriz">
+<meta name="apple-mobile-web-app-title" content="Cicatriz Online">
 <link rel="manifest" href="app/jogo.webmanifest">
-<link rel="icon" type="image/png" href="app/favicone2.png">
-<link rel="apple-touch-icon" href="app/icone2-180.png">
-<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="app/abre-750x1334.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="app/abre-1334x750.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre-1125x2436.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre-2436x1125.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre-1170x2532.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre-2532x1170.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre-1179x2556.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre-2556x1179.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre-1206x2622.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre-2622x1206.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="app/abre-828x1792.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="app/abre-1792x828.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre-1242x2688.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre-2688x1242.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre-1284x2778.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre-2778x1284.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre-1290x2796.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre-2796x1290.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre-1320x2868.jpg">
-<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre-2868x1320.jpg">
+<link rel="icon" type="image/png" href="app/favicone3.png">
+<link rel="apple-touch-icon" href="app/icone3-180.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="app/abre3-750x1334.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="app/abre3-1334x750.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre3-1125x2436.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre3-2436x1125.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre3-1170x2532.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre3-2532x1170.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre3-1179x2556.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre3-2556x1179.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre3-1206x2622.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre3-2622x1206.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="app/abre3-828x1792.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="app/abre3-1792x828.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre3-1242x2688.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre3-2688x1242.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre3-1284x2778.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre3-2778x1284.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre3-1290x2796.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre3-2796x1290.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="app/abre3-1320x2868.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="app/abre3-2868x1320.jpg">
 <script>addEventListener('beforeinstallprompt', e => { e.preventDefault(); window.__inst = e; dispatchEvent(new Event('podeinstalar')); }); addEventListener('appinstalled', () => { window.__inst = null; dispatchEvent(new Event('instalou')); });</script>
-<link rel="stylesheet" href="v1230060954/style.css">
-<link rel="preload" as="image" href="v1230060954/img/fundo.webp">
+<link rel="preload" as="image" href="v1230103455/img/cidade-mini.webp" fetchpriority="high">
+<link rel="preload" as="image" href="v1230103455/img/cidade.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="v1230103455/img/titulo.png" fetchpriority="high">
+<style>@font-face{font-family:VT323;font-display:swap;src:url(fontes/vt323-latin.woff2) format('woff2')}
+#carga{position:fixed;inset:0;z-index:100;overflow:hidden;background:#120c38;color:#fff6dc;transition:opacity .5s}#carga.vai{opacity:0;pointer-events:none}
+#carga .arte{position:absolute;image-rendering:pixelated;background:url(img/cidade.jpg) 50% 0/100% 100% no-repeat,url(img/cidade-mini.webp) 50% 0/100% 100% no-repeat}
+#carga h1{position:absolute;margin:0;aspect-ratio:66/27;background:url(img/titulo.png) 50%/100% 100% no-repeat;image-rendering:pixelated;font-size:0;color:transparent;z-index:1}
+#carga .meio{position:absolute;z-index:1;box-sizing:border-box;display:grid;gap:7px;text-align:center;padding:10px 14px;border:3px solid #1a0a2a;border-radius:4px;background:#1c1030f2;box-shadow:inset 0 0 0 2px #d99a3a}
+#carga #cst{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#carga .trilho{position:relative;height:24px;border:3px solid #ffd257;border-radius:0;background:#0c0618;box-shadow:none;overflow:hidden;width:auto}
+#carga .trilho i{display:block;height:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(#fff0a8 0 28%,#ffc23e 28% 66%,#e08a20 66%);box-shadow:none;animation:none}
+#carga #cpc{position:absolute;inset:0;display:grid;place-items:center;font:700 19px/1 VT323,ui-monospace,monospace;color:#fff;text-shadow:2px 0 #1a0a2a,-2px 0 #1a0a2a,0 2px #1a0a2a,0 -2px #1a0a2a}
+#carga #cdica{margin:0;min-height:2.300em;max-width:none;display:grid;place-items:center;font:400 20px/1.15 VT323,ui-monospace,monospace;color:#fff6dc;opacity:1;transform:none;transition:none;text-shadow:none}
+/* em pe: o ceu continua para cima da imagem e guarda o titulo. O castelo fica inteiro, com a ponta livre */
+#carga{--sa:env(safe-area-inset-top,0px);--sb0:env(safe-area-inset-bottom,0px);--t:calc(var(--sa) + max(112px,13.5vh));--h:min(calc(100vh - var(--t)),183vw)}
+#carga .arte{bottom:0;left:50%;height:var(--h);width:calc(var(--h)*16/9);transform:translateX(-50%)}
+#carga h1{left:50%;transform:translateX(-50%);height:calc(max(112px,13.5vh) - 20px);bottom:calc(var(--h) + 8px)}
+#carga .meio{left:50%;transform:translateX(-50%);width:min(440px,calc(100vw - 24px));bottom:calc(14px + var(--sb0))}
+/* deitado e PC: a imagem preenche a tela a partir do topo, e o titulo fica no ceu da esquerda, acima da cicatriz */
+@media (min-aspect-ratio:4/3){#carga{--w:max(100vw,177.78vh)}#carga .arte{bottom:auto;top:0;width:var(--w);height:calc(var(--w)*9/16)}
+#carga h1{bottom:auto;transform:none;height:auto;width:calc(var(--w)*.275);top:calc(var(--w)*.012);left:max(calc(14px + env(safe-area-inset-left,0px)),calc(50vw - var(--w)*.45))}
+#carga .meio{width:min(520px,calc(100vw - 40px));top:calc(var(--w)*.394);bottom:auto;padding:12px 16px}}
+@media (min-aspect-ratio:21/10) and (min-height:561px){#carga .meio{top:auto;bottom:6px;padding:8px 14px;width:640px}}
+/* celular deitado: o vao embaixo do castelo e baixo, tudo mais fino */
+@media (min-aspect-ratio:4/3) and (max-height:560px){#carga .meio{top:auto;bottom:max(5px,var(--sb0));padding:5px 10px;gap:3px;width:min(600px,60vw);grid-template-columns:200px 1fr;align-items:center;gap:10px}#carga .trilho{height:20px;border-width:2px}#carga #cpc{font-size:16px}#carga #cdica{font-size:16px;line-height:1.05;min-height:2.100em}}
+/* tela larga demais: a altura manda, para a base do castelo nunca sair */
+@media (min-aspect-ratio:12/5){#carga{--w:calc(100vh*2.36)}#carga h1{left:calc(50vw - var(--w)*.45)}#carga::before{content:'';position:absolute;inset:0;background:linear-gradient(#120c38 0,#5a2488 38%,#e0507c 52%,#3a1c5c 58%,#26744c 66%,#1f5a44)}}</style>
+<link rel="stylesheet" href="v1230103455/style.css">
+
 </head>
 <body>
-<div id="carga"><div class="arte"></div><div class="meio"><h1 class="lustre">CICATRIZ ONLINE</h1><p id="cst">Forjando o mundo…</p><div class="trilho"><i></i></div><b id="cpc" data-cru>0%</b><p id="cdica"></p></div></div>
+<div id="carga"><div class="arte"></div><h1>Cicatriz Online</h1><div class="meio"><p id="cst"></p><div class="trilho"><i></i><b id="cpc" data-cru>0%</b></div><p id="cdica"></p></div></div>
 <script>
 try { const s = sessionStorage.getItem('cic_volta') && sessionStorage.getItem('cic_tela'); if (s) { const d = document.createElement('div'), i = new Image(), p = document.createElement('p'); d.id = 'telap'; i.src = s; p.textContent = (localStorage.cic_lang || (/^(pt|es|gl)/i.test(navigator.language) ? 'pt' : 'en')) === 'en' ? 'Updating. Everything is paused, nobody gets hurt' : 'Atualizando. Tudo parado, ninguém apanha'; d.append(i, p); document.body.append(d); setTimeout(() => d.remove(), 45000); } } catch { /* sem armazenamento */ }
 { // carregamento de verdade: cada arquivo que chega empurra a barra
   const $ = s => document.querySelector(s), C = $('#carga'), en = (localStorage.cic_lang || (/^pt/i.test(navigator.language) ? 'pt' : 'en')) === 'en', calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const ST = en ? ['Forging the world…', 'Lighting the scar…', 'Waking the monsters…', 'Opening the gates…'] : ['Forjando o mundo…', 'Acendendo a cicatriz…', 'Acordando os monstros…', 'Abrindo os portões…'];
   const DI = en ? ['Rarer monsters glow brighter, and so does what they drop.', 'Eating and drinking keeps your life coming back.', 'A white skull means that player attacked an innocent.', 'Roll at the last moment: a perfect dodge slows time.', 'Every weapon trains its own skill. The more you hit, the better you get.', 'The higher the mountain, the stronger what lives there.', 'Bosses learn who heals. Protect your healer.'] : ['Quanto mais raro o monstro, mais ele brilha. E o que ele solta também.', 'Comer e beber mantém sua vida voltando sozinha.', 'Caveira branca: aquele jogador atacou um inocente.', 'Role no último instante: a esquiva perfeita deixa o tempo lento.', 'Cada arma treina a própria habilidade. Quanto mais bate, melhor fica.', 'Quanto mais alto na montanha, mais forte é quem mora lá.', 'Os chefes aprendem quem está curando. Proteja o curandeiro.'];
-  const N = 1e9; let vistos = 0, alvo = 0.04, v = 0, piso = 0, fim = 0, ant = performance.now(), d = Math.floor(Math.random() * DI.length); const dica = () => { const p = $('#cdica'); if (!p) return; p.classList.remove('on'); setTimeout(() => { p.textContent = DI[d++ % DI.length]; p.classList.add('on'); }, 320); }; dica(); const td = setInterval(dica, 4200);
+  const N = 1e9; let vistos = 0, alvo = 0.04, v = 0, piso = 0, fim = 0, ant = performance.now(), d = 0; try { d = (+localStorage.cic_dica || 0) % DI.length; localStorage.cic_dica = d + 1; } catch { d = Math.floor(Math.random() * DI.length); } $('#cdica').textContent = DI[d]; // uma dica por carregamento, a proxima vem na proxima vez
   try { new PerformanceObserver(l => { vistos += l.getEntries().filter(e => /\.js/.test(e.name)).length; alvo = Math.max(alvo, Math.min(0.7, vistos / N * 0.7)); }).observe({ type: 'resource', buffered: true }); } catch { /* navegador antigo: a barra anda pelo tempo */ }
-  if (!calmo) for (let i = 0; i < 26; i++) { const b = document.createElement('i'); b.className = 'br'; b.style.cssText = `left:${(i * 37 + 9) % 100}%;--t:${5 + i % 5 * 1.4}s;--d:-${i * 0.7}s;--x:${(i % 7 - 3) * 14}px;--s:${2 + i % 4}px`; C.append(b); }
-  window.__carga = k => { alvo = Math.max(alvo, k); if (k >= 1) fim = 1; };
-  const passo = () => { if (!C.isConnected) return; const ag = performance.now(), n = Math.min(12, (ag - ant) / 33), teto = fim ? 1 : Math.min(0.97, alvo + 0.12); ant = ag; v += (alvo - v) * (1 - Math.pow(fim ? 0.68 : 0.93, n)) + (v < teto ? 0.0007 * n : 0); v = Math.min(v, teto); if (fim && v > 0.985) v = 1; $('.trilho i').style.transform = 'scaleX(' + v + ')'; $('#cpc').textContent = Math.floor(v * 100) + '%'; $('#cst').textContent = ST[Math.min(3, Math.floor(v * 4))]; if (v >= 1) { clearInterval(td); C.classList.add('vai'); setTimeout(() => C.remove(), calmo ? 10 : 750); return; } setTimeout(passo, 33); }; passo();
+  let andou = Date.now(); const parou = setInterval(() => { if (window.__pronto || fim || alvo >= 0.7 || !C.isConnected) return clearInterval(parou); if (document.hidden) { andou = Date.now(); return; } if (Date.now() - andou > 25000 && window.__falha && !/[?&]antiga=/.test(location.search)) { clearInterval(parou); window.__falha(en ? 'The internet stopped halfway. Tap Try again.' : 'A internet parou no meio. Toque em Tentar de novo.'); } }, 1000);
+  window.__carga = k => { andou = Date.now(); alvo = Math.max(alvo, k); if (k >= 1) fim = 1; };
+  const passo = () => { if (!C.isConnected) return; const ag = performance.now(), n = Math.min(12, (ag - ant) / 33), teto = fim ? 1 : Math.min(0.97, alvo + 0.12); ant = ag; v += (alvo - v) * (1 - Math.pow(fim ? 0.68 : 0.93, n)) + (v < teto ? 0.0007 * n : 0); v = Math.min(v, teto); if (fim && v > 0.985) v = 1; $('.trilho i').style.transform = 'scaleX(' + v + ')'; $('#cpc').textContent = Math.floor(v * 100) + '%'; $('#cst').textContent = ST[Math.min(3, Math.floor(v * 4))]; if (v >= 1) { C.classList.add('vai'); setTimeout(() => C.remove(), calmo ? 10 : 750); return; } setTimeout(passo, 33); }; passo();
 }
 </script>
 <canvas id="gl"></canvas><canvas id="hud"></canvas><div id="vig"></div>
@@ -96,12 +123,12 @@ try { const s = sessionStorage.getItem('cic_volta') && sessionStorage.getItem('c
 { // avisa na tela se o jogo não conseguir abrir
   const falha = t => { if (window.__falhou) return; window.__falhou = 1; const cg = document.getElementById('carga'); if (cg) cg.remove(); document.getElementById('title').hidden = false; const p = document.getElementById('load'); p.textContent = t; const b = document.createElement('button'); b.textContent = 'Tentar de novo'; b.className = 'main'; b.style.cssText = 'display:block;margin-top:12px'; b.onclick = () => location.reload(); p.append(b);
     // versão nova quebrada ou pela metade: abre a última que funcionou
-    const v = (/(v\d+)\/js\//.exec(document.documentElement.innerHTML) || [])[1], antiga = /[?&]antiga=/.test(location.search); if (v && !antiga && navigator.serviceWorker && navigator.serviceWorker.controller) { try { sessionStorage.setItem('cic_ruim', v); } catch { /* sem armazenamento */ } const ir = () => location.replace(location.pathname + '?antiga=' + Date.now()); let volta = 0; try { volta = sessionStorage.getItem('cic_volta'); } catch { /* sem armazenamento */ } if (volta) return ir(); const a = document.createElement('button'); a.textContent = 'Abrir a versão anterior'; a.style.cssText = 'display:block;margin-top:8px'; a.onclick = ir; p.append(a); } };
+    const v = (/(v\d+)\/js\//.exec(document.documentElement.innerHTML) || [])[1], antiga = /[?&]antiga=/.test(location.search); if (v && !antiga && navigator.serviceWorker && navigator.serviceWorker.controller) { try { sessionStorage.setItem('cic_ruim', v); } catch { /* sem armazenamento */ } const ir = () => location.replace(location.pathname + '?antiga=' + Date.now()); let volta = 0; try { volta = sessionStorage.getItem('cic_volta'); } catch { /* sem armazenamento */ } window.__voltaJa = () => caches.open('entrada').then(C => C.match(location.pathname.replace(/index\.html$/, ''))).then(q => q && q.text()).then(t => { if (!t || t.includes(v + '/js/')) return false; ir(); return true; }).catch(() => false); if (volta) return ir(); window.__voltaJa(); const a = document.createElement('button'); a.textContent = 'Abrir a versão anterior'; a.style.cssText = 'display:block;margin-top:8px'; a.onclick = ir; p.append(a); } };
   window.__falha = falha;
   const erro = m => { if (window.__pronto) return; falha(/webgl/i.test(m) ? 'Este navegador não liberou o 3D. Abra o link pelo Chrome atualizado.' : 'O jogo não abriu. Motivo: ' + String(m).slice(0, 160)); };
   addEventListener('error', e => (e.target && e.target.rel === 'stylesheet' && /^https/.test(e.target.href)) || erro(e.message || 'um arquivo não carregou'), true); addEventListener('unhandledrejection', e => erro(e.reason && e.reason.message || e.reason));
 }
 </script>
-<script>{ const L = [["v1230060954/js/main.js",1856195],["v1230060954/js/p-YCMDKGUM.js",1442928],["v1230060954/js/p-D4N26VWN.js",893],["v1230060954/js/p-5XS5ZDA5.js",289222],["v1230060954/js/p-QRIJA5SB.js",235],["v1230060954/m/base.bin",1048274]], T = L.reduce((a, q) => a + q[1], 0); let g = 0; Promise.all(L.map(async ([u]) => { const r = await fetch(u), R = r.body.getReader(); for (;;) { const { done, value } = await R.read(); if (done) break; g += value.length; __carga(Math.min(1, g / T) * 0.7); } })).catch(() => { }).finally(() => import('./v1230060954/js/main.js').catch(e => window.__falha && window.__falha('Não consegui baixar o jogo. Confira a internet e toque em Tentar de novo.'))); }</script>
+<script>{ const L = [["v1230103455/js/main.js",1949685],["v1230103455/js/p-QHENYNYL.js",1496532],["v1230103455/js/p-D4N26VWN.js",893],["v1230103455/js/p-ZINHQEWA.js",291391],["v1230103455/js/p-QRIJA5SB.js",235],["v1230103455/m/base.bin",1048274]], T = L.reduce((a, q) => a + q[1], 0); let g = 0; Promise.all(L.map(async ([u]) => { const r = await fetch(u), R = r.body.getReader(); for (;;) { const { done, value } = await R.read(); if (done) break; g += value.length; __carga(Math.min(1, g / T) * 0.7); } })).catch(() => { }).finally(() => import('./v1230103455/js/main.js').catch(e => window.__falha && window.__falha('Não consegui baixar o jogo. Confira a internet e toque em Tentar de novo.'))); }</script>
 </body>
 </html>

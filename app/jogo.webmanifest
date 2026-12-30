@@ -1,13 +1,14 @@
 {
-  "id": "../", "start_url": "../?i=2", "scope": "../",
-  "name": "Cicatriz Online", "short_name": "Cicatriz",
+  "id": "../", "start_url": "../?i=3", "scope": "../",
+  "name": "Cicatriz Online", "short_name": "Cicatriz Online",
   "description": "RPG de ação online em 3D: cace monstros, vença chefes e suba o castelo de cem andares com os amigos.",
   "lang": "pt-BR", "dir": "ltr", "categories": ["games"],
   "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "orientation": "any",
-  "background_color": "#0a1226", "theme_color": "#0a1226",
+  "background_color": "#120c38", "theme_color": "#120c38",
   "icons": [
-    { "src": "icone2-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icone2-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icone2-redondo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icone3-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone3-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone3-redondo-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icone3-redondo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

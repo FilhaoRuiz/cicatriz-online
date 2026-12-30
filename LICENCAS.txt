@@ -175,3 +175,4 @@ Som de chuva, trovao, rio, vento e fogo (29/12/2026): montados por codigo no pro
 Mini mapa (30/12): todos os desenhos em pixel feitos por nós em public/js/minimapa.js.
 Portais de pedra dos bairros, cidade e masmorras (30/12): modelo e efeito feitos por nós em public/js/portico.js.
 Casa de guilda, Bairro do Lago e guardião do baú: peças já listadas neste arquivo e geometria nossa.
+- Filme de estreia (public/filmes/estreia-*.mp4): gravado dentro do próprio jogo, com a voz do Kokoro (Apache 2.0) e a música "Heroic Adventure" que já está na lista de músicas acima.
