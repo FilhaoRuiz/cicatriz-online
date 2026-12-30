@@ -161,3 +161,7 @@ MONSTROS DO CASTELO (andares 1 a 5)
 ===== Fontes das letras (SIL Open Font License 1.1, uso comercial livre) =====
 Alegreya Sans, de Juan Pablo del Peral (Huerta Tipografica), e Grenze Gotisch, de Renata Polastri (Omnibus-Type). Arquivos em public/fontes, via Fontsource.
 - Texturas da interface (public/img/ui: pedra, couro, papel, moldura, costura, botoes): feitas para este jogo.
+VT323, de Peter Hull (SIL Open Font License 1.1, uso comercial livre): letra do visual em pixel art. Arquivos em public/fontes, via Fontsource.
+
+===== Visual em pixel art (29/12/2026) =====
+Feito para este jogo (public/js/pix.js): câmera de cima, ponto quadrado, paleta, contorno, luz da noite, chão, madeira, pedra, moldura e relógio. Nenhum sprite, cenário ou personagem de outro jogo foi usado. Bonecos e bichos são os mesmos do jogo, com as licenças já listadas acima, redesenhados em pixel na hora.
