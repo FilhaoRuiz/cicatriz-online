@@ -170,7 +170,10 @@ Montarias (29/12/2026): as 15 usam os bichos que o jogo ja tinha (mesmas licenca
 Som de chuva, trovao, rio, vento e fogo (29/12/2026): montados por codigo no proprio jogo (public/js/clima-som.js). Nenhum arquivo de som foi baixado.
 
 
-Ícones dos materiais e drops (public/img/materiais.webp): 48 desenhados para este jogo em tools/arte-mat/desenha.py; pérola e chave vêm da folha de itens do próprio jogo.
+Ícones dos materiais e drops (public/img/materiais.webp): 52 desenhados para este jogo em tools/arte-mat/desenha.py; pérola e chave vêm da folha de itens do próprio jogo.
+Ícones de elixir, prato e comida das vilas (public/img/comes.webp): 21 desenhados para este jogo em tools/arte-mat/comes.py.
+Chapéu, barba, crista e enfeite de cabeça de orc, goblin e povo lagarto (public/js/cocares.js): 24 peças modeladas por nós.
+Pincelada de pedra, madeira, osso, folha e peça lisa do cenário (public/js/pintor.js) e os 24 desenhos animados de golpe e magia (public/js/pixel.js): feitos por conta, no próprio jogo.
 
 Mini mapa (30/12): todos os desenhos em pixel feitos por nós em public/js/minimapa.js.
 Portais de pedra dos bairros, cidade e masmorras (30/12): modelo e efeito feitos por nós em public/js/portico.js.
