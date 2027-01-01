@@ -928,8 +928,8 @@ body.emcap.capluta #bar{display:flex!important}body.emcap.capluta #bar>*:not(.at
 .passos .agora::before{border-color:#ffd060;background:#ffd060;color:#2a1600}
 
 /* ícone de magia: desenho cheio, em pontos, grande dentro do botão */
-.mgx{display:block;fill:none;stroke:none;overflow:hidden}.mgx image{image-rendering:pixelated}
-#bar .mg svg.mgx,.cel #bar .mg svg.mgx{width:84%;height:84%;margin:auto}.mag svg.mgx,.tile svg.mgx{width:100%;height:100%}
+.mgx{display:block;fill:none;stroke:none;overflow:hidden}.mgx image{image-rendering:pixelated}.mgliso .mgx image{image-rendering:auto}
+#bar .mg svg.mgx,.cel #bar .mg svg.mgx{width:96%;height:96%;margin:auto}#bar .atk svg.mgx,#bar .rol svg.mgx{width:86%;height:86%;margin:auto}.cel #bar .atk svg.mgx{width:74%;height:74%}#broll svg.mgx,.cel #broll svg.mgx{width:78%;height:78%;margin:auto}.mag svg.mgx,.tile svg.mgx{width:100%;height:100%}
 
 #fendaq{position:fixed;left:50%;bottom:calc(150px + var(--sb,0px));transform:translateX(-50%);z-index:61;width:min(380px,calc(100vw - 24px));box-sizing:border-box;padding:12px 14px;border-radius:13px;border:2px solid #b07aff;background:var(--pd,#1f1914);box-shadow:0 8px 26px #000c;color:#fff;text-align:center}
 #fendaq b{font-size:18px;color:#d8b8ff}#fendaq p{margin:5px 0 3px;font-size:15px;line-height:1.25}#fendaq small{color:#e8d8b8;font-size:13px}#fendaq nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}#fendaq button{min-height:44px}

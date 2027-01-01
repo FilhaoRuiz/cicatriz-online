@@ -179,3 +179,8 @@ Mini mapa (30/12): todos os desenhos em pixel feitos por nós em public/js/minim
 Portais de pedra dos bairros, cidade e masmorras (30/12): modelo e efeito feitos por nós em public/js/portico.js.
 Casa de guilda, Bairro do Lago e guardião do baú: peças já listadas neste arquivo e geometria nossa.
 - Filme de estreia (public/filmes/estreia-*.mp4): gravado dentro do próprio jogo, com a voz do Kokoro (Apache 2.0) e a música "Heroic Adventure" que já está na lista de músicas acima.
+
+Ícones das magias, do Atacar e da Esquiva (01/01/2027, public/img/magias.webp): 126 desenhos em pixel de 48 x 48, feitos um por um para este jogo em tools/arte-magia/. Nenhuma imagem de fora.
+Mãos de todo mundo (01/01/2027, public/js/maosdados.js e peças em public/gente/): dedos e palma do Universal Base Characters [Standard], de Quaternius (CC0), com esqueleto de 16 ossos por mão e poses feitos no projeto (tools/gente/maos.py).
+Luvas das cinco classes e manoplas de metal (01/01/2027, public/js/luvas.js): geometria nossa.
+Viagem entre andares (01/01/2027, public/js/subida.js, subidacena.js, subidarelevo.js e figuravoo.js): cena desenhada na hora, toda por código nosso, com o mapa, as plantas e as casas que o jogo já tinha. Os sons dela são feitos por código em public/js/audio.js.
